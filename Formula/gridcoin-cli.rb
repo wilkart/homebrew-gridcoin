@@ -20,7 +20,7 @@ class GridcoinCli < Formula
   end
 
   bottle do
-    root_url "https://link.storjshare.io/s/jupustiwoehjm3ykmvynoa4uq6la/bottles/"
+    root_url "https://link.storjshare.io/raw/jupustiwoehjm3ykmvynoa4uq6la/bottles"
     sha256 cellar: :any, arm64_golden_gate: "5fde230291ed487fdf235f6f28e1d76ad2f5f8bbf1df81369e9c22dd23f0f547"
   end
 
