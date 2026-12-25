@@ -22,6 +22,7 @@ class GridcoinCli < Formula
   bottle do
     root_url "https://bottles.gridcoin.pl"
     sha256 cellar: :any, arm64_tahoe: "fd0e09a7a8b797ea8c6c2a6251ed1817d0c8d5471afce0cdcde40a1f7839469b"
+    sha256 cellar: :any, arm64_golden_gate: "5fde230291ed487fdf235f6f28e1d76ad2f5f8bbf1df81369e9c22dd23f0f547"
   end
 
   depends_on "boost"
