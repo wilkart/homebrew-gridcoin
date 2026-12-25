@@ -3,8 +3,8 @@ class GridcoinCli < Formula
   homepage "https://gridcoin.us/"
 
   stable do
-    url "https://github.com/gridcoin-community/Gridcoin-Research/archive/refs/tags/5.5.0.0.tar.gz"
-    sha256 "407e06412903737f9afdeda5bad2503471bcf24e7672a97a35b8069cbffa27e8"
+    url "https://github.com/gridcoin-community/Gridcoin-Research/archive/refs/tags/5.5.3.0.tar.gz"
+    sha256 "e1fc18fdb3adff7862a0fe9836f52467e7d0ffa298b50058e1b15d2d50b300e8"
     patch <<-EOS
       diff --git a/src/clientversion.cpp b/src/clientversion.cpp
       index c0729302d..8735ebfe1 100644
