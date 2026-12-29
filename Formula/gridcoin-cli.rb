@@ -19,6 +19,8 @@ class GridcoinCli < Formula
     EOS
   end
 
+  revision 1
+
   bottle do
     root_url "https://link.storjshare.io/raw/jupustiwoehjm3ykmvynoa4uq6la/bottles"
     sha256 cellar: :any, arm64_tahoe: "199770083f0548a0f99791ce28d382a98a3a2727abecfb41a78ee28d01541358"
@@ -36,7 +38,7 @@ class GridcoinCli < Formula
 
   def install
     cmake_args = %w[
-      -DCMAKE_PREFIX_PATH=#{Formula["icu4c@78"].opt_prefix}
+      -DCMAKE_PREFIX_PATH=#{Formula["icu4c@79"].opt_prefix}
       -DENABLE_GUI=off
       -DENABLE_TESTS=off
       -DCMAKE_BUILD_TYPE=Release
