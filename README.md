@@ -88,7 +88,7 @@ Send GRC to support it.
 
     GRC: RyaMjQmvWbpey3xxuQnrVNUqJWphLqQxqt
 
-Brew bottles are stored on decentralized cloud storage platform.
+Brew bottles are stored on decentralized storage platform.
 Send ERC20 USDC tokens via Ethereum (L1) network to support it.
 
     USDC: 0x22Ec31C57e88cD1561701f1f5e49FbF5f9B0E861
