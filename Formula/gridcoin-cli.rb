@@ -29,7 +29,7 @@ class GridcoinCli < Formula
   depends_on "openssl@3"
   depends_on "miniupnpc"
   depends_on "libzip"
-  depends_on "icu4c@78"
+  depends_on "icu4c@79"
   depends_on "pkg-config" => :build
   depends_on "libtool" => :build
   depends_on "cmake" => :build
